@@ -176,7 +176,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -201,7 +201,7 @@
     "highlineConnection": false,
     "attendance": {
       "fall2026": false,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -350,7 +350,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -493,7 +493,7 @@
     "highlineConnection": false,
     "attendance": {
       "fall2026": false,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -1426,7 +1426,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -1547,7 +1547,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -1850,7 +1850,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -2141,7 +2141,7 @@
     "highlineConnection": false,
     "attendance": {
       "fall2026": false,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -2940,7 +2940,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -3123,7 +3123,7 @@
     ],
     "attendance": {
       "fall2026": true,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
@@ -3393,7 +3393,7 @@
     "highlineConnection": false,
     "attendance": {
       "fall2026": false,
-      "winter2027": true
+      "winter2027": false
     }
   },
   {
